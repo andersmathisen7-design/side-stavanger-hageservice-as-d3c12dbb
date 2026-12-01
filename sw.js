@@ -1,6 +1,6 @@
 "use strict";
-const LAGER = "side-fb660f03";
-const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css"];
+const LAGER = "side-e7c48ed7";
+const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/beplantning-av-hager/","./tjenester/beplantning-av-parkanlegg/"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(LAGER).then((c) => c.addAll(FORHAND)).then(() => self.skipWaiting()));
