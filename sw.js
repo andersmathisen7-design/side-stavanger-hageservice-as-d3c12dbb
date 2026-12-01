@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-e7c48ed7";
+const LAGER = "side-f41bed32";
 const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/beplantning-av-hager/","./tjenester/beplantning-av-parkanlegg/"];
 
 self.addEventListener("install", (e) => {
